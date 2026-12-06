@@ -15,7 +15,7 @@
 
 ## Registry
 ### general
-- `20261206-about-this-kb` — **About this knowledge base** — `topics/general/about-this-kb.md` — What this KB is, how it is laid out, and how to add notes to it.
+- `20261206-about-this-kb` — **About this knowledge base** — [topics/general/about-this-kb.md](topics/general/about-this-kb.md) — What this KB is, how it is laid out, and how to add notes to it.
 
 ### git
-- `20261206-undo-last-commit` — **Undo the last git commit** — `topics/git/undo-last-commit.md` — How to undo the most recent git commit, keeping or discarding its changes, and when not to.
+- `20261206-undo-last-commit` — **Undo the last git commit** — [topics/git/undo-last-commit.md](topics/git/undo-last-commit.md) — How to undo the most recent git commit, keeping or discarding its changes, and when not to.
