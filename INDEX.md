@@ -11,7 +11,7 @@
 - Use only tags from the controlled vocabulary below; add a new tag here before using it.
 
 ## Controlled tags
-`git`
+`git`, `c`, `obsidian`, `ticket`
 
 ## Registry
 ### general
@@ -19,3 +19,14 @@
 
 ### git
 - `20261206-undo-last-commit` — **Undo the last git commit** — [topics/git/undo-last-commit.md](topics/git/undo-last-commit.md) — How to undo the most recent git commit, keeping or discarding its changes, and when not to.
+
+### knowledge
+- `20261213-obsidian-kb-setup` — **Setting up a personal knowledge base in Obsidian** — [topics/knowledge/obsidian-kb-setup.md](topics/knowledge/obsidian-kb-setup.md) — Folder layout, bidirectional links, tickets and Dataview dashboards for a personal knowledge base in Obsidian.
+- `20261213-git-stash` — **Git Stash** — [topics/knowledge/git-stash.md](topics/knowledge/git-stash.md) — What git stash does and how to use it to save and restore uncommitted changes.
+- `20261213-git-workflow` — **Git Workflow** — [topics/knowledge/git-workflow.md](topics/knowledge/git-workflow.md) — How to handle a temporary branch switch in git without losing uncommitted work.
+- `20261213-printf-debugging` — **Printf Debugging** — [topics/knowledge/printf-debugging.md](topics/knowledge/printf-debugging.md) — Debugging by inserting print statements, useful when a debugger is hard to set up, such as in legacy C code.
+- `20261213-c-legacy-code-reading` — **C Legacy Code Reading** — [topics/knowledge/c-legacy-code-reading.md](topics/knowledge/c-legacy-code-reading.md) — Project note for understanding a set of C programs (more than ten independent Linux processes) before adding features.
+- `20261213-ticket-dashboard` — **Ticket Dashboard** — [topics/knowledge/ticket-dashboard.md](topics/knowledge/ticket-dashboard.md) — Obsidian Dataview dashboard listing all ticket notes in this topic, sorted by due date. Needs the Dataview plugin.
+- `20261213-tk-001-fix-printf-output` — **TK-001 Fix printf output** — [topics/knowledge/tk-001-fix-printf-output.md](topics/knowledge/tk-001-fix-printf-output.md) — Ticket to fix the wrong output format in print_and_bar_message in demo.py.
+- `20261213-tk-002-update-copilot-notes` — **TK-002 Update Copilot notes** — [topics/knowledge/tk-002-update-copilot-notes.md](topics/knowledge/tk-002-update-copilot-notes.md) — Ticket to write down how to use # in Copilot Chat to reference context, and save it to the knowledge base.
+- File: [topics/knowledge/make-obsidian-kb.ps1](topics/knowledge/make-obsidian-kb.ps1) — PowerShell script (not a note) that creates the Obsidian folders, notes and tickets above on Windows.
