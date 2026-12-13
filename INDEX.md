@@ -11,9 +11,16 @@
 - Use only tags from the controlled vocabulary below; add a new tag here before using it.
 
 ## Controlled tags
-`git`, `c`, `obsidian`, `ticket`
+`git`, `c`, `obsidian`, `ticket`, `codegraph`, `mcp`
 
 ## Registry
+### codegraph
+- `20261213-codegraph-install` — **Install CodeGraph and initialize a project** — [topics/codegraph/install-and-init.md](topics/codegraph/install-and-init.md) — How to install the CodeGraph CLI on Windows and build a project's code graph with codegraph init.
+- `20261213-codegraph-copilot-vscode` — **Configure CodeGraph for GitHub Copilot in VS Code** — [topics/codegraph/copilot-vscode.md](topics/codegraph/copilot-vscode.md) — How to connect CodeGraph to GitHub Copilot in VS Code as an MCP server, automatically or by hand.
+- `20261213-codegraph-claude-desktop` — **Configure CodeGraph for Claude Desktop** — [topics/codegraph/claude-desktop.md](topics/codegraph/claude-desktop.md) — How to add CodeGraph to Claude Desktop by editing claude_desktop_config.json, including the full-path fix for Windows.
+- `20261213-codegraph-disable-old-config` — **Disable an old MCP server in claude_desktop_config.json** — [topics/codegraph/disable-old-config.md](topics/codegraph/disable-old-config.md) — Why JSON comments do not work in claude_desktop_config.json, and how to turn off an old MCP server by removing its block and keeping a backup.
+- `20261213-codegraph-known-limits` — **CodeGraph known limits** — [topics/codegraph/known-limits.md](topics/codegraph/known-limits.md) — What CodeGraph does not find or may trim, such as #define macros, so you know when to read source files directly.
+
 ### general
 - `20261206-about-this-kb` — **About this knowledge base** — [topics/general/about-this-kb.md](topics/general/about-this-kb.md) — What this KB is, how it is laid out, and how to add notes to it.
 
