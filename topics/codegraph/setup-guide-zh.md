@@ -61,6 +61,13 @@ codegraph install --print-config copilot-vscode
 ### 4. 配置 Claude Desktop
 配置文件位置：
 - Windows：`%APPDATA%\Claude\claude_desktop_config.json`
+- 系统当前位置  
+set tt=C:\Users\user\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\claude_desktop_config.json  
+set ss=C:\My\daily\2026\12\13  
+xcopy /y %tt% %ss%  
+## mcp  
+C:\Users\user\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\claude_desktop_config.json  
+
 - macOS：`~/Library/Application Support/Claude/claude_desktop_config.json`
 
 也可以在 Claude Desktop 中打开：Settings → Developer → Edit Config。
