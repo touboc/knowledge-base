@@ -20,6 +20,7 @@
 - `20261213-codegraph-claude-desktop` — **Configure CodeGraph for Claude Desktop** — [topics/codegraph/claude-desktop.md](topics/codegraph/claude-desktop.md) — How to add CodeGraph to Claude Desktop by editing claude_desktop_config.json, including the full-path fix for Windows.
 - `20261213-codegraph-disable-old-config` — **Disable an old MCP server in claude_desktop_config.json** — [topics/codegraph/disable-old-config.md](topics/codegraph/disable-old-config.md) — Why JSON comments do not work in claude_desktop_config.json, and how to turn off an old MCP server by removing its block and keeping a backup.
 - `20261213-codegraph-known-limits` — **CodeGraph known limits** — [topics/codegraph/known-limits.md](topics/codegraph/known-limits.md) — What CodeGraph does not find or may trim, such as #define macros, so you know when to read source files directly.
+- `20261213-codegraph-setup-zh` — **CodeGraph MCP 配置指南（中文）** — [topics/codegraph/setup-guide-zh.md](topics/codegraph/setup-guide-zh.md) — Chinese summary of installing CodeGraph and connecting it to GitHub Copilot in VS Code and Claude Desktop.
 
 ### general
 - `20261206-about-this-kb` — **About this knowledge base** — [topics/general/about-this-kb.md](topics/general/about-this-kb.md) — What this KB is, how it is laid out, and how to add notes to it.
