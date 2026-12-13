@@ -11,7 +11,7 @@
 - Use only tags from the controlled vocabulary below; add a new tag here before using it.
 
 ## Controlled tags
-`git`, `c`, `obsidian`, `ticket`, `codegraph`, `mcp`
+`git`, `c`, `obsidian`, `ticket`, `codegraph`, `mcp`, `life`
 
 ## Registry
 ### codegraph
@@ -38,3 +38,6 @@
 - `20261213-tk-001-fix-printf-output` — **TK-001 Fix printf output** — [topics/knowledge/tk-001-fix-printf-output.md](topics/knowledge/tk-001-fix-printf-output.md) — Ticket to fix the wrong output format in print_and_bar_message in demo.py.
 - `20261213-tk-002-update-copilot-notes` — **TK-002 Update Copilot notes** — [topics/knowledge/tk-002-update-copilot-notes.md](topics/knowledge/tk-002-update-copilot-notes.md) — Ticket to write down how to use # in Copilot Chat to reference context, and save it to the knowledge base.
 - File: [topics/knowledge/make-obsidian-kb.ps1](topics/knowledge/make-obsidian-kb.ps1) — PowerShell script (not a note) that creates the Obsidian folders, notes and tickets above on Windows.
+
+### life
+- `20261213-clothing-warmth-26` — **26度穿衣法：衣服的度数表** — [topics/life/clothing-warmth-26.md](topics/life/clothing-warmth-26.md) — How many degrees each garment counts for the 26-degree dressing rule, and how to add layers.
