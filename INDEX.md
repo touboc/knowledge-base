@@ -11,9 +11,12 @@
 - Use only tags from the controlled vocabulary below; add a new tag here before using it.
 
 ## Controlled tags
-`git`, `c`, `obsidian`, `ticket`, `codegraph`, `mcp`, `life`
+`git`, `c`, `obsidian`, `ticket`, `codegraph`, `mcp`, `life`, `ai`
 
 ## Registry
+### ai
+- `20261214-c-unit-test-with-ai-agent` — **AI Agent 做 C 语言单体测试的四点心得** — [topics/ai/c-unit-test-with-ai-agent.md](topics/ai/c-unit-test-with-ai-agent.md) — Four lessons on using an AI agent for GDB-based unit tests in C (small runnable example first, loop automation, easy-to-hard end conditions, version control), plus a loop round limit and per-round log files.
+
 ### codegraph
 - `20261213-codegraph-install` — **Install CodeGraph and initialize a project** — [topics/codegraph/install-and-init.md](topics/codegraph/install-and-init.md) — How to install the CodeGraph CLI on Windows and build a project's code graph with codegraph init.
 - `20261213-codegraph-copilot-vscode` — **Configure CodeGraph for GitHub Copilot in VS Code** — [topics/codegraph/copilot-vscode.md](topics/codegraph/copilot-vscode.md) — How to connect CodeGraph to GitHub Copilot in VS Code as an MCP server, automatically or by hand.
