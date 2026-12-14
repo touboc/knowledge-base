@@ -16,6 +16,7 @@
 ## Registry
 ### ai
 - `20261214-c-unit-test-with-ai-agent` — **AI Agent 做 C 语言单体测试的四点心得** — [topics/ai/c-unit-test-with-ai-agent.md](topics/ai/c-unit-test-with-ai-agent.md) — Four lessons on using an AI agent for GDB-based unit tests in C (small runnable example first, loop automation, easy-to-hard end conditions, version control), plus a loop round limit and per-round log files.
+- `20261214-c-unit-test-with-ai-agent-en` — **Four Lessons on Using an AI Agent for C Unit Tests** — [topics/ai/c-unit-test-with-ai-agent-en.md](topics/ai/c-unit-test-with-ai-agent-en.md) — English version of the lessons on using an AI agent for GDB-based C unit tests, with the loop round limit and per-round log files.
 
 ### codegraph
 - `20261213-codegraph-install` — **Install CodeGraph and initialize a project** — [topics/codegraph/install-and-init.md](topics/codegraph/install-and-init.md) — How to install the CodeGraph CLI on Windows and build a project's code graph with codegraph init.
